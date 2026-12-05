@@ -2,7 +2,7 @@
 <h3 align="center">Strategy · Program Development · Data</h3>
 
 <p align="center">
-I build data teams and geospatial systems, and the strategy that connects them. I turn complex spatial data into work that informs policy and public understanding.
+I turn technology and data strategy into operations, building teams and systems that scale.
 </p>
 
 - 🗺️ Associate Director of Data Engineering at the [Center for Geospatial Solutions](https://cgsearth.org/) at the [Lincoln Institute of Land Policy](https://www.lincolninst.edu/), where I'm building the center's first data engineering practice
