@@ -1,5 +1,5 @@
 <h1 align="center">🌏 Hi, I'm Reina 🌎</h1>
-<h3 align="center">Data · Strategy · Operations</h3>
+<h3 align="center">Strategy · Program Development · Data</h3>
 
 <p align="center">
 I build data teams and geospatial systems, and the strategy that connects them. I turn complex spatial data into work that informs policy and public understanding.
